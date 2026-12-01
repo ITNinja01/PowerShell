@@ -12,7 +12,7 @@
 RootModule = 'OpenNumismat.psm1'
 
 # Version number of this module.
-ModuleVersion = '1.4.1'
+ModuleVersion = '1.5.0'
 
 # Supported PSEditions
 # CompatiblePSEditions = @()
@@ -30,7 +30,7 @@ CompanyName = 'ITNinja01'
 Copyright = '2026'
 
 # Description of the functionality provided by this module
-Description = 'This module enables access to data from an Open Numismat-exported JSON file, allowing seamless integration of the database within PowerShell."'
+Description = 'Provides PowerShell tools for querying an Open Numismat-exported JSON database by country, grade, mint, mint year, series, and title, as well as retrieving random coins and coin-grading information and images. The module also includes completeness reports for several United States quarter series, CoinWeek news, and functions for retrieving current gold, silver, or copper spot prices.'
 
 # Minimum version of the PowerShell engine required by this module
 PowerShellVersion = '5.1'
@@ -69,24 +69,25 @@ PowerShellVersion = '5.1'
 # NestedModules = @()
 
 # Functions to export from this module, for best performance, do not use wildcards and do not delete the entry, use an empty array if there are no functions to export.
-FunctionsToExport = 'Get-CountryByLetter',
- 'Get-CountryByName', 
- 'Get-Grade', 
- 'Get-MintSearch', 
- 'Get-MintYear', 
- 'Get-MintYearSearch', 
- 'Get-ThreeRandomCoins',     
- 'Get-SeriesSearch',
-'Get-TitleSearch', 
-'Get-GradeInformation', 
-'Get-GradeImageExample', 
-'Get-USStatesQuartersReport',
-'Get-USAmericanWomenQuartersReport',
-'Get-USSemiquincentennialQuartersReport',
-'Get-USAmericaBeautifulQuartersReport',
+FunctionsToExport = 'Get-CoinWeekNewsFeed',
+'Get-CountryByLetter',
+'Get-CountryByName',
+'Get-Grade',
+'Get-GradeImageExample',
+'Get-GradeInformation',
 'Get-MetalPriceSpot',
-'Test-JSONConnection',
-'Get-USDCAndTerritoriesQuartersReport'
+'Get-MintSearch',
+'Get-MintYear',
+'Get-MintYearSearch',
+'Get-SeriesSearch',
+'Get-ThreeRandomCoins',
+'Get-TitleSearch',
+'Get-USAmericaBeautifulQuartersReport',
+'Get-USAmericanWomenQuartersReport',
+'Get-USDCAndTerritoriesQuartersReport',
+'Get-USSemiquincentennialQuartersReport',
+'Get-USStatesQuartersReport',
+'Test-JSONConnection'
 
 # Cmdlets to export from this module, for best performance, do not use wildcards and do not delete the entry, use an empty array if there are no cmdlets to export.
 CmdletsToExport = '*'
@@ -118,7 +119,7 @@ PrivateData = @{
         # LicenseUri = ''
 
         # A URL to the main website for this project.
-        ProjectUri = 'https://github.com/OpenNumismat/open-numismat'
+        ProjectUri = 'https://github.com/ITNinja01/PowerShell/tree/main/OpenNumismat'
 
         # A URL to an icon representing this module.
         # IconUri = ''
@@ -140,10 +141,9 @@ PrivateData = @{
  } # End of PrivateData hashtable
 
 # HelpInfo URI of this module
-# HelpInfoURI = ''
+ HelpInfoURI = 'https://github.com/OpenNumismat/open-numismat'
 
 # Default prefix for commands exported from this module. Override the default prefix using Import-Module -Prefix.
 # DefaultCommandPrefix = ''
 
 }
-
