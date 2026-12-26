@@ -36,3 +36,5 @@ Export-ModuleMember -Function Get-USSemiquincentennialQuartersReport
 Export-ModuleMember -Function Get-USStatesQuartersReport
 . $PSScriptRoot\Functions\Test-JSONConnection.ps1
 Export-ModuleMember -Function Test-JSONConnection
+. $PSScriptRoot\Functions\Get-GradeReport.ps1
+Export-ModuleMember -Function Get-GradeReport
