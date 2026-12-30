@@ -6,7 +6,6 @@
 A collection of PowerShell projects, utilities, experiments, and just-for-fun scripts. Browse by topic, adapt a tool for your workflow, or use the examples to learn how PowerShell can help with everyday tasks and administration.
 
 > **This is a toolbox, not a single application.** Most scripts are independent, and their prerequisites and behavior can differ.
-
 ## 🗺️ What's inside
 
 ### 🧰 Administration & identity
